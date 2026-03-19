@@ -1,0 +1,116 @@
+{
+  "home": "Benvenuto",
+  "Work": "Progetti",
+  "contact": "Contatto",
+  "en cours": "In corso",
+  "formation": "Formazione",
+  "pres": "Una breve introduzione alla raccolta sottostante: i suoi contenuti, il suo creatore, ecc. Sii conciso e chiaro, ma non troppo, per evitare che venga completamente ignorata.",
+  "About": "Chi sono",
+  "Formations": "Formazione",
+  "ABOUT ME": "Chi sono",
+  "Experience": "Esperienze lavorative",
+  "Languages and framework": "Linguaggi e Framework",
+  "Contact Us": "Contattami",
+  "projet_en_cours": "Progetti in corso",
+  "projet_en_ligne": "Progetti online",
+  "Label.firstname": "Nome",
+  "Label.lastname": "Cognome",
+  "Label.message": "Messaggio",
+  "Label.send": "Invia",
+  "Label.email": "Email",
+  "send": "Invia messaggio",
+  "View": "Visualizza",
+  "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis culpa cumque doloribus exercitationem explicabo, incidunt ipsa maiores minima minus mollitia nobis odit porro praesentium quas quisquam quod reprehenderit vel voluptatum",
+  "Read More": "Leggi di più...",
+  "description1": "Integrazione del front-end.",
+  "description2": "Sviluppo, manutenzione e supporto tecnico degli strumenti di reporting per il back office.",
+  "description3": "Analisi dei progetti e redazione di specifiche tecniche e documentazione.",
+  "description4": "Supporto telefonico ed email per gli utenti del portale, in italiano e inglese.",
+  "description5": "Supporto remoto su PC o server per problematiche relative ai software.",
+  "description6": "Gestione del ticket, analisi del problema e identificazione della soluzione secondo le tempistiche definite nei Service Level Agreement.",
+  "description7": "Assistenza presso il cliente.",
+  "description8": "Supporto remoto su PC per problemi software/hardware.",
+  "description9": "Analisi del problema e individuazione della soluzione secondo le tempistiche concordate con il cliente.",
+  "errorName-1": "Inserisci il tuo nome!",
+  "errorName-2": "Il nome contiene caratteri non validi!",
+  "errorName-3": "Il nome è mancante!",
+  "errorLastName-1": "Inserisci il tuo cognome!",
+  "errorLastName-2": "Il cognome contiene caratteri non validi!",
+  "errorLastName-3": "Il cognome è mancante!",
+  "errorEmail-1": "Inserisci un indirizzo email!",
+  "errorEmail-2": "Indirizzo email non valido!",
+  "errorEmail-3": "L'email è vuota!",
+  "errorMessage-1": "Il messaggio è vuoto!",
+  "errorMessage-2": "Il messaggio deve contenere meno di 1000 caratteri!",
+  "errorChecked-1": "Condizioni non accettate!",
+  "successSentMail": "Messaggio inviato con successo!",
+  "errorGlobale": "Il modulo non è stato compilato correttamente!",
+  "resumeProjet": "Il portfolio è stato sviluppato con React e Symfony e rappresenta una sintesi della mia esperienza nello sviluppo web front-end e back-end. Altre funzionalità sono ancora in fase di implementazione per mostrare ulteriormente le mie competenze come sviluppatore.",
+  "cv": "Scarica il mio CV",
+  "navbar": {
+    "home": "Home",
+    "work": "Progetti",
+    "formations": "Formazioni",
+    "contact": "Contatto"
+  },
+  "footer": {
+    "about": {
+      "title": "Su di me"
+    },
+    "projects": {
+      "title": "Progetti Realizzati",
+      "project1": "Gestione orari",
+      "project2": "Dashboard Supporto",
+      "project3": "App Help Desk"
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "home": "Home",
+      "skills": "Competenze",
+      "projects": "Progetti",
+      "contact": "Contatto"
+    },
+    "cv": {
+      "title": "CV"
+    },
+    "copyright": "Amar Syll. Tutti i diritti riservati."
+  },
+  "privacy": {
+    "title": "Politica sulla Privacy",
+    "close": "Chiudi",
+    "acceptAndContinue": "Accetta e continua",
+    "acceptance": "Continuando a navigare su questo sito, accetti questa politica sulla privacy.",
+    "banner": {
+      "title": "Informazione importante:",
+      "description": "La tua navigazione su questo sito viene registrata per controllare usi abusivi e la frequenza di consultazione. Nessun dato viene condiviso con terze parti.",
+      "learnMore": "Scopri di più",
+      "understand": "Ho capito"
+    },
+    "sections": {
+      "collection": {
+        "title": "Raccolta dati di navigazione",
+        "description": "Per motivi di sicurezza e per migliorare la tua esperienza utente, alcuni dati di navigazione vengono registrati durante la tua visita su questo sito."
+      },
+      "data": {
+        "title": "Dati raccolti",
+        "description": "Le seguenti informazioni possono essere raccolte in modo anonimo:",
+        "item1": "• Pagine visitate e durata della consultazione",
+        "item2": "• Tipo di browser e dispositivo utilizzato",
+        "item3": "• Paese di provenienza",
+        "item4": "• Ora e data di accesso"
+      },
+      "usage": {
+        "title": "Utilizzo dei dati",
+        "description": "Questi dati ci permettono di:",
+        "item1": "• Garantire la sicurezza del sito e prevenire attacchi",
+        "item2": "• Migliorare le prestazioni e l'esperienza utente",
+        "item3": "• Comprendere l'utilizzo del sito per ottimizzare i contenuti"
+      },
+      "protection": {
+        "title": "Protezione dei dati",
+        "description": "I dati servono esclusivamente a controllare gli utenti abusivi e la frequenza di consultazioni, e non sono condivisi con alcuna terza parte. I dati raccolti sono memorizzati in modo sicuro e conservati per un periodo limitato."
+      }
+    }
+  }
+}
+

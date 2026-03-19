@@ -1,0 +1,126 @@
+{
+  "home": "Bienvenue",
+  "Work": "Projets",
+  "contact": "Contact",
+  "en cours": "En cours",
+  "formation": "Formation",
+  "pres": "Une brève introduction à la collection ci-dessous : son contenu, son créateur, etc. Soyez concis et clair, mais pas trop, pour éviter qu'on l'ignore complètement.",
+  "About": "À propos",
+  "Formations": "Formations",
+  "ABOUT ME": "À propos de moi",
+  "Experience": "Expériences professionnelles",
+  "Languages and framework": "Langages et frameworks",
+  "Contact Us": "Contactez-moi",
+  "projet_en_cours": "Projets en cours",
+  "projet_en_ligne": "Projets en ligne",
+  "Label.firstname": "Prénom",
+  "Label.lastname": "Nom",
+  "Label.message": "Message",
+  "Label.send": "Envoyer",
+  "Label.email": "Email",
+  "send": "Envoyer le message",
+  "View": "Voir",
+  "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis culpa cumque doloribus exercitationem explicabo, incidunt ipsa maiores minima minus mollitia nobis odit porro praesentium quas quisquam quod reprehenderit vel voluptatum",
+  "Read More": "Lire la suite...",
+  "description1": "Intégration du front-end.",
+  "description2": "Développement, maintenance et support technique des outils de reporting back-office.",
+  "description3": "Analyse des projets et rédaction de spécifications techniques et de documentation.",
+  "description4": "Support téléphonique et email pour les utilisateurs du portail en italien et en anglais.",
+  "description5": "Support à distance sur PC ou serveur pour les problèmes logiciels.",
+  "description6": "Prise en charge du ticket, analyse du problème et identification de la solution selon les délais définis dans les accords de niveau de service.",
+  "description7": "Assistance sur site chez le client.",
+  "description8": "Support à distance sur PC pour des problèmes logiciels/matériels.",
+  "description9": "Analyse du problème et identification de la solution selon les délais convenus avec le client.",
+  "errorName-1": "Veuillez entrer votre prénom !",
+  "errorName-2": "Le prénom contient des caractères non valides !",
+  "errorName-3": "Le prénom est manquant !",
+  "errorLastName-1": "Veuillez entrer votre nom !",
+  "errorLastName-2": "Le nom contient des caractères non valides !",
+  "errorLastName-3": "Le nom est manquant !",
+  "errorEmail-1": "Veuillez entrer une adresse email !",
+  "errorEmail-2": "Adresse email invalide !",
+  "errorEmail-3": "L'email est vide !",
+  "errorMessage-1": "Le message est vide !",
+  "Chargement du portfolio...": "Chargement du des donnèes...",
+  "Oops ! Une erreur est survenue": "Oops ! Une erreur est survenue",
+  "Nous n'avons pas pu charger les données du portfolio.": "Nous n'avons pas pu charger les données du portfolio.",
+  "Cela peut être dû à :": "Cela peut être dû à :",
+  "Un problème de connexion internet": "Un problème de connexion internet",
+  "Le serveur est temporairement indisponible": "Le serveur est temporairement indisponible",
+  "Une erreur technique": "Une erreur technique",
+  "Réessayer": "Réessayer",
+  "Rafraîchir la page": "Rafraîchir la page",
+  "Si le problème persiste, veuillez revenir plus tard.": "Si le problème persiste, veuillez revenir plus tard.",
+  "errorMessage-2": "Le message doit contenir moins de 1000 caractères !",
+  "errorChecked-1": "Conditions non acceptées !",
+  "successSentMail": "Message envoyé avec succès !",
+  "errorGlobale": "Le formulaire n'a pas été rempli correctement !",
+  "resumeProjet": "Ce portfolio a été développé avec React et Symfony. Il résume mon expérience dans le développement web front-end et back-end. D'autres fonctionnalités seront bientôt ajoutées pour démontrer davantage mes compétences de développeur.",
+  "cv": "Télécharger mon CV",
+  "navbar": {
+    "home": "Accueil",
+    "work": "Projets",
+    "formations": "Formations",
+    "contact": "Contact"
+  },
+  "footer": {
+    "about": {
+      "title": "À propos de moi"
+    },
+    "projects": {
+      "title": "Projets Réalisés",
+      "project1": "Gestion des horaires",
+      "project2": "Dashboard Support",
+      "project3": "Help Desk App"
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "home": "Accueil",
+      "skills": "Compétences",
+      "projects": "Projets",
+      "contact": "Contact"
+    },
+    "cv": {
+      "title": "CV"
+    },
+    "copyright": "Amar Syll. Tous droits réservés."
+  },
+  "privacy": {
+    "title": "Politique de Confidentialité",
+    "close": "Fermer",
+    "acceptAndContinue": "Accepter et continuer",
+    "acceptance": "En continuant à naviguer sur ce site, vous acceptez cette politique de confidentialité.",
+    "banner": {
+      "title": "Information importante :",
+      "description": "Votre navigation sur ce site est enregistrée pour contrôler les utilisations abusives et la fréquence de consultations. Aucune donnée n'est partagée avec des tiers.",
+      "learnMore": "En savoir plus",
+      "understand": "J'ai compris"
+    },
+    "sections": {
+      "collection": {
+        "title": "Collecte de données de navigation",
+        "description": "Pour des raisons de sécurité et afin d'améliorer votre expérience utilisateur, certaines données de navigation sont enregistrées lors de votre visite sur ce site."
+      },
+      "data": {
+        "title": "Données collectées",
+        "description": "Les informations suivantes peuvent être collectées de manière anonyme :",
+        "item1": "• Pages visitées et durée de consultation",
+        "item2": "• Type de navigateur et appareil utilisé",
+        "item3": "• Pays de provenance",
+        "item4": "• Heure et date d'accès"
+      },
+      "usage": {
+        "title": "Utilisation des données",
+        "description": "Ces données nous permettent de :",
+        "item1": "• Assurer la sécurité du site et prévenir les attaques",
+        "item2": "• Améliorer les performances et l'expérience utilisateur",
+        "item3": "• Comprendre l'utilisation du site pour optimiser son contenu"
+      },
+      "protection": {
+        "title": "Protection des données",
+        "description": "Les données servent uniquement à contrôler les utilisateurs abusifs et la fréquence de consultations, et ne sont partagées avec aucune tierce partie. Les données collectées sont stockées de manière sécurisée et conservées pour une durée limitée."
+      }
+    }
+  }
+
+}

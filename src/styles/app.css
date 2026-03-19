@@ -1,0 +1,16 @@
+@import "tailwindcss";
+.stats-dashboard {
+    padding: 20px;
+}
+
+.chart-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.chart-item {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+}
