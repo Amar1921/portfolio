@@ -34,9 +34,6 @@ Portfolio de développeur full-stack avec un design éditorial haut de gamme ins
 
 Le frontend React consomme une API REST Symfony qui expose les données du portfolio (projets, formations, compétences, expériences) en trois langues (FR, EN, IT).
 
-### Démo live
-
-🔗 **[amarsyll.pro](https://amarsyll.pro)**
 
 ---
 
