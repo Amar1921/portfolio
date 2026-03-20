@@ -269,7 +269,7 @@ rsync -avz dist/ user@server:/var/www/portfolio/
 
 # Config Apache (VirtualHost)
 <VirtualHost *:443>
-    ServerName amarsyll.pro
+    ServerName exemple.com
     DocumentRoot /var/www/portfolio
 
     <Directory /var/www/portfolio>
@@ -283,8 +283,8 @@ rsync -avz dist/ user@server:/var/www/portfolio/
 
     # SSL
     SSLEngine on
-    SSLCertificateFile /etc/letsencrypt/live/amarsyll.pro/fullchain.pem
-    SSLCertificateKeyFile /etc/letsencrypt/live/amarsyll.pro/privkey.pem
+    SSLCertificateFile /etc/letsencrypt/live/exemple.com/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/exemple.com/privkey.pem
 </VirtualHost>
 ```
 
