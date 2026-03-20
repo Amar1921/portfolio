@@ -102,8 +102,8 @@
         "description": "Pour des raisons de sécurité et afin d'améliorer votre expérience utilisateur, certaines données de navigation sont enregistrées lors de votre visite sur ce site."
       },
       "data": {
-        "title": "Données collectées",
-        "description": "Les informations suivantes peuvent être collectées de manière anonyme :",
+        "title": "Données collectées: ",
+        "description": "Les informations suivantes peuvent être collectées de manière anonyme: ",
         "item1": "• Pages visitées et durée de consultation",
         "item2": "• Type de navigateur et appareil utilisé",
         "item3": "• Pays de provenance",

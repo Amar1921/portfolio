@@ -93,7 +93,7 @@
       },
       "data": {
         "title": "Dati raccolti",
-        "description": "Le seguenti informazioni possono essere raccolte in modo anonimo:",
+        "description": "Le seguenti informazioni possono essere raccolte in modo anonimo: ",
         "item1": "• Pagine visitate e durata della consultazione",
         "item2": "• Tipo di browser e dispositivo utilizzato",
         "item3": "• Paese di provenienza",
