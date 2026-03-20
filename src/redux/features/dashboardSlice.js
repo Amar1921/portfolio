@@ -3,8 +3,9 @@ import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import axios from 'axios';
 
 const currentLangue = localStorage.getItem('langue') ? localStorage.getItem('langue') : 'fr'
-const PER_PAGE = 6;
-
+const USE_FIXTURES = import.meta.env.VITE_USE_FIXTURES === "true";
+const API_BASE_URL = import.meta.env.VITE_BASE_URL;
+import fixtureData from "@/data/fixtures.json";
 // État initial
 const initialState = {
     data: null,
@@ -29,19 +30,24 @@ const initialState = {
 };
 
 // URL de base de votre API (à ajuster selon votre configuration)
-const API_BASE_URL = import.meta.env.VITE_BASE_URL || 'http://localhost:8000';
-
 // Action asynchrone pour récupérer toutes les données du dashboard
 export const getDashboardData = createAsyncThunk(
     'dashboard/getData',
     async (_, { rejectWithValue }) => {
         try {
+            if (USE_FIXTURES) {
+                // Simule un petit délai réseau pour voir le preloader/skeleton
+                await new Promise((r) => setTimeout(r, 500));
+                return fixtureData;
+            }
+
             const response = await axios.get(`${API_BASE_URL}/portfolio`, {
                 headers: {
                     'Content-Type': 'application/json',
                 }
             });
             return response.data;
+            //return response.data;
         } catch (error) {
             // Gestion spécifique de l'erreur 429
             if (error.response?.status === 429) {
@@ -70,19 +76,6 @@ const dashboardSlice = createSlice({
     name: 'dashboard',
     initialState,
     reducers: {
-        // Réinitialiser l'état du dashboard
-        resetDashboard: (state) => {
-            state.data = null;
-            state.loading = false;
-            state.error = null;
-            state.lastFetched = null;
-            state.rateLimiter.state = false;
-        },
-        // Effacer les erreurs
-        clearError: (state) => {
-            state.error = null;
-            state.rateLimiter.state = false;
-        },
         setLangue: (state, action) => {
             state.langue = action.payload;
             localStorage.setItem('langue', action.payload)
@@ -166,11 +159,8 @@ const dashboardSlice = createSlice({
 
 // Export des actions
 export const {
-    resetDashboard,
-    setCount,
     setPage,
     setLangue,
-    clearError,
     updateRateLimiter,
     clearRateLimiter
 } = dashboardSlice.actions;
@@ -198,19 +188,6 @@ export const selectUserInfo = (state) => ({
     blockedUntil: state.dashboard.data?.blockedUntil
 });
 
-export const selectProjects = (state) => state.dashboard.data?.projects || [];
-export const selectDisplayedProjects = (state) =>
-    state.dashboard.data?.projects?.filter(project => project.is_displayed) || [];
-
-export const selectFormations = (state) => state.dashboard.data?.formations || [];
-export const selectSkills = (state) => state.dashboard.data?.skylls || [];
-export const selectExperiences = (state) => state.dashboard.data?.experiences || [];
-
-// Sélecteur pour obtenir les certifications d'une formation spécifique
-export const selectFormationCertificats = (formationId) => (state) => {
-    const formation = state.dashboard.data?.formations?.find(f => f.id === formationId);
-    return formation?.certificats || [];
-};
 
 // Export du reducer
 export default dashboardSlice.reducer;

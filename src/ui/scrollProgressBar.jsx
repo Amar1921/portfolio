@@ -33,7 +33,9 @@ const ScrollProgressBar = () => {
 
     return (
         <Box>
-            <StyledLinearProgress variant="determinate" value={scrollProgress} />
+            <StyledLinearProgress sx={{
+                height : 10
+            }} variant="determinate" value={scrollProgress} />
         </Box>
     );
 };

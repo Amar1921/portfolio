@@ -1,0 +1,192 @@
+{
+  "email": "john.doe@example.com",
+  "firstname": "John",
+  "lastname": "Doe",
+  "telephone": "0612345678",
+  "presentation_fr": "Développeur Full-Stack passionné avec 5 ans d'expérience dans la création d'applications web modernes. Spécialisé en React et Symfony, je conçois des solutions performantes, sécurisées et évolutives.",
+  "presentation_en": "Passionate Full-Stack developer with 5 years of experience building modern web applications. Specialized in React and Symfony, I design performant, secure, and scalable solutions.",
+  "presentation_it": "Sviluppatore Full-Stack appassionato con 5 anni di esperienza nella creazione di applicazioni web moderne. Specializzato in React e Symfony, progetto soluzioni performanti, sicure e scalabili.",
+  "adresse": "Paris, France",
+  "github": "https://github.com/johndoe",
+  "linkedin": "https://www.linkedin.com/in/johndoe",
+  "tel_1": "+33 6 12 34 56 78",
+  "tel_2": null,
+  "avatar": null,
+
+  "projects": [
+    {
+      "id": 1,
+      "name": "TaskFlow",
+      "description_fr": "<h3>Application de gestion de tâches collaborative</h3><p>TaskFlow est une application web permettant aux équipes de gérer leurs projets avec des tableaux <strong>Kanban</strong>, des assignations de tâches et un suivi en temps réel.</p><ul><li>Drag & drop des tâches entre colonnes</li><li>Notifications en temps réel via <strong>Socket.IO</strong></li><li>Filtrage avancé par assigné, date et priorité</li><li>Export PDF des rapports d'avancement</li></ul><p>Stack : <strong>React</strong>, <strong>Redux Toolkit</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>MySQL</strong>, <strong>Socket.IO</strong></p>",
+      "description_en": "<h3>Collaborative Task Management App</h3><p>TaskFlow is a web application that enables teams to manage projects with <strong>Kanban</strong> boards, task assignments, and real-time tracking.</p><ul><li>Drag & drop tasks between columns</li><li>Real-time notifications via <strong>Socket.IO</strong></li><li>Advanced filtering by assignee, date, and priority</li><li>PDF export for progress reports</li></ul><p>Stack: <strong>React</strong>, <strong>Redux Toolkit</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>MySQL</strong>, <strong>Socket.IO</strong></p>",
+      "description_it": "<h3>App di gestione attività collaborativa</h3><p>TaskFlow è un'applicazione web che consente ai team di gestire progetti con bacheche <strong>Kanban</strong>, assegnazioni e monitoraggio in tempo reale.</p><ul><li>Drag & drop delle attività tra colonne</li><li>Notifiche in tempo reale tramite <strong>Socket.IO</strong></li><li>Filtro avanzato per assegnatario, data e priorità</li><li>Esportazione PDF dei report di avanzamento</li></ul><p>Stack: <strong>React</strong>, <strong>Redux Toolkit</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>MySQL</strong>, <strong>Socket.IO</strong></p>",
+      "date": "2025-09-15T00:00:00+00:00",
+      "updated_at": "2026-02-20T14:30:00+00:00",
+      "is_displayed": true,
+      "images": [
+        { "id": 1, "path": "/uploads/projects/taskflow-dashboard.webp", "name": "Dashboard", "uploadedAt": null },
+        { "id": 2, "path": "/uploads/projects/taskflow-kanban.webp", "name": "Kanban Board", "uploadedAt": null },
+        { "id": 3, "path": "/uploads/projects/taskflow-reports.webp", "name": "Reports", "uploadedAt": null }
+      ],
+      "link": "https://taskflow-demo.example.com",
+      "github": "https://github.com/johndoe/taskflow"
+    },
+    {
+      "id": 2,
+      "name": "ShopEase",
+      "description_fr": "<h3>Plateforme e-commerce complète</h3><p>ShopEase est une plateforme e-commerce avec panier, paiement <strong>Stripe</strong>, gestion des stocks et tableau de bord administrateur.</p><ul><li>Catalogue produits avec recherche full-text</li><li>Panier persistant et checkout sécurisé</li><li>Intégration <strong>Stripe</strong> pour les paiements</li><li>Panel admin avec gestion commandes et statistiques</li></ul><p>Stack : <strong>Symfony 7</strong>, <strong>Doctrine</strong>, <strong>React</strong>, <strong>Tailwind CSS</strong>, <strong>MySQL</strong>, <strong>Stripe API</strong></p>",
+      "description_en": "<h3>Complete E-commerce Platform</h3><p>ShopEase is a full e-commerce platform with cart, <strong>Stripe</strong> payments, stock management, and admin dashboard.</p><ul><li>Product catalog with full-text search</li><li>Persistent cart and secure checkout</li><li><strong>Stripe</strong> integration for payments</li><li>Admin panel with order management and analytics</li></ul><p>Stack: <strong>Symfony 7</strong>, <strong>Doctrine</strong>, <strong>React</strong>, <strong>Tailwind CSS</strong>, <strong>MySQL</strong>, <strong>Stripe API</strong></p>",
+      "description_it": "<h3>Piattaforma e-commerce completa</h3><p>ShopEase è una piattaforma e-commerce con carrello, pagamenti <strong>Stripe</strong>, gestione stock e dashboard amministrativa.</p><ul><li>Catalogo prodotti con ricerca full-text</li><li>Carrello persistente e checkout sicuro</li><li>Integrazione <strong>Stripe</strong> per i pagamenti</li><li>Pannello admin con gestione ordini e statistiche</li></ul><p>Stack: <strong>Symfony 7</strong>, <strong>Doctrine</strong>, <strong>React</strong>, <strong>Tailwind CSS</strong>, <strong>MySQL</strong>, <strong>Stripe API</strong></p>",
+      "date": "2025-03-10T00:00:00+00:00",
+      "updated_at": "2025-12-05T09:15:00+00:00",
+      "is_displayed": true,
+      "images": [
+        { "id": 4, "path": "/uploads/projects/shopease-home.webp", "name": "Homepage", "uploadedAt": null },
+        { "id": 5, "path": "/uploads/projects/shopease-product.webp", "name": "Product Page", "uploadedAt": null },
+        { "id": 6, "path": "/uploads/projects/shopease-admin.webp", "name": "Admin Panel", "uploadedAt": null }
+      ],
+      "link": "https://shopease-demo.example.com",
+      "github": "https://github.com/johndoe/shopease"
+    },
+    {
+      "id": 3,
+      "name": "DevBlog",
+      "description_fr": "<h3>Blog technique avec CMS</h3><p>Un blog de développement avec éditeur <strong>Markdown</strong>, système de commentaires, catégories et recherche.</p><ul><li>Éditeur Markdown avec preview en temps réel</li><li>Système de tags et catégories</li><li>Authentification JWT avec rôles (admin/auteur/lecteur)</li><li>SEO optimisé avec métadonnées dynamiques</li></ul><p>Stack : <strong>Symfony</strong>, <strong>EasyAdmin</strong>, <strong>React</strong>, <strong>MUI</strong>, <strong>JWT</strong></p>",
+      "description_en": "<h3>Technical Blog with CMS</h3><p>A developer blog with <strong>Markdown</strong> editor, comment system, categories, and search.</p><ul><li>Markdown editor with real-time preview</li><li>Tag and category system</li><li>JWT authentication with roles (admin/author/reader)</li><li>SEO optimized with dynamic metadata</li></ul><p>Stack: <strong>Symfony</strong>, <strong>EasyAdmin</strong>, <strong>React</strong>, <strong>MUI</strong>, <strong>JWT</strong></p>",
+      "description_it": "<h3>Blog tecnico con CMS</h3><p>Un blog per sviluppatori con editor <strong>Markdown</strong>, sistema di commenti, categorie e ricerca.</p><ul><li>Editor Markdown con anteprima in tempo reale</li><li>Sistema di tag e categorie</li><li>Autenticazione JWT con ruoli (admin/autore/lettore)</li><li>SEO ottimizzato con metadati dinamici</li></ul><p>Stack: <strong>Symfony</strong>, <strong>EasyAdmin</strong>, <strong>React</strong>, <strong>MUI</strong>, <strong>JWT</strong></p>",
+      "date": "2024-06-20T00:00:00+00:00",
+      "updated_at": "2025-08-10T18:00:00+00:00",
+      "is_displayed": true,
+      "images": [
+        { "id": 7, "path": "/uploads/projects/devblog-home.webp", "name": "Blog Home", "uploadedAt": null },
+        { "id": 8, "path": "/uploads/projects/devblog-editor.webp", "name": "Editor", "uploadedAt": null }
+      ],
+      "link": "",
+      "github": "https://github.com/johndoe/devblog"
+    },
+    {
+      "id": 4,
+      "name": "WeatherNow",
+      "description_fr": "<h3>Application météo interactive</h3><p>Application météo avec géolocalisation, prévisions 7 jours et cartes interactives <strong>Leaflet</strong>.</p><ul><li>Géolocalisation automatique</li><li>Prévisions horaires et hebdomadaires</li><li>Carte interactive avec couches météo</li><li>Graphiques <strong>Chart.js</strong> des tendances</li></ul><p>Stack : <strong>React</strong>, <strong>Leaflet</strong>, <strong>Chart.js</strong>, <strong>OpenWeather API</strong></p>",
+      "description_en": "<h3>Interactive Weather App</h3><p>Weather application with geolocation, 7-day forecast, and interactive <strong>Leaflet</strong> maps.</p><ul><li>Automatic geolocation</li><li>Hourly and weekly forecasts</li><li>Interactive map with weather layers</li><li><strong>Chart.js</strong> trend graphs</li></ul><p>Stack: <strong>React</strong>, <strong>Leaflet</strong>, <strong>Chart.js</strong>, <strong>OpenWeather API</strong></p>",
+      "description_it": "<h3>App meteo interattiva</h3><p>Applicazione meteo con geolocalizzazione, previsioni a 7 giorni e mappe interattive <strong>Leaflet</strong>.</p><ul><li>Geolocalizzazione automatica</li><li>Previsioni orarie e settimanali</li><li>Mappa interattiva con layer meteo</li><li>Grafici <strong>Chart.js</strong> delle tendenze</li></ul><p>Stack: <strong>React</strong>, <strong>Leaflet</strong>, <strong>Chart.js</strong>, <strong>OpenWeather API</strong></p>",
+      "date": "2024-01-15T00:00:00+00:00",
+      "updated_at": "2024-09-22T11:45:00+00:00",
+      "is_displayed": true,
+      "images": [
+        { "id": 9, "path": "/uploads/projects/weather-dashboard.webp", "name": "Dashboard", "uploadedAt": null }
+      ],
+      "link": "https://weathernow-demo.example.com",
+      "github": "https://github.com/johndoe/weathernow"
+    }
+  ],
+
+  "formations": [
+    {
+      "id": 22,
+      "title": "Titre Professionnel Développeur Web",
+      "name_fr": "Titre professionnel de Développeur web et web mobile",
+      "name_en": "Professional Title — Web and Mobile Web Developer",
+      "name_it": "Titolo Professionale — Sviluppatore Web e Web Mobile",
+      "description_fr": "<h2>Titre Professionnel Développeur Web et Web Mobile</h2><p>Formation couvrant l'ensemble des compétences front-end et back-end : HTML5, CSS3, JavaScript, Angular, Bootstrap, Python, PHP, Symfony, SQL, NoSQL.</p>",
+      "description_en": "<h2>Professional Title: Web and Mobile Web Developer</h2><p>Training covering full front-end and back-end skills: HTML5, CSS3, JavaScript, Angular, Bootstrap, Python, PHP, Symfony, SQL, NoSQL.</p>",
+      "description_it": "<h2>Titolo Professionale: Sviluppatore Web e Web Mobile</h2><p>Formazione completa sulle competenze front-end e back-end: HTML5, CSS3, JavaScript, Angular, Bootstrap, Python, PHP, Symfony, SQL, NoSQL.</p>",
+      "debut": "2021-12-23T00:00:00+00:00",
+      "fin": "2024-12-24T00:00:00+00:00",
+      "ecole": "Formation Pro",
+      "isDisplayed": true,
+      "certificats": [
+        { "id": 3, "path": "certificat-dwwm-example.webp", "name": "certificat-dwwm" }
+      ],
+      "location": "Paris"
+    },
+    {
+      "id": 31,
+      "title": "Symfony — Évolution progressive",
+      "name_fr": "Symfony v4/v5 par la pratique",
+      "name_en": "Symfony v4/v5 Hands-on",
+      "name_it": "Symfony v4/v5 pratico",
+      "description_fr": "<p>Cours couvrant les bases du framework Symfony : routing, Twig, Doctrine, CRUD, authentification, Fixtures, Faker, pagination et déploiement FTP.</p>",
+      "description_en": "<p>Course covering Symfony framework basics: routing, Twig, Doctrine, CRUD, authentication, Fixtures, Faker, pagination, and FTP deployment.</p>",
+      "description_it": "<p>Corso sulle basi del framework Symfony: routing, Twig, Doctrine, CRUD, autenticazione, Fixtures, Faker, paginazione e deployment FTP.</p>",
+      "debut": "2022-10-12T00:00:00+00:00",
+      "fin": "2023-05-02T00:00:00+00:00",
+      "ecole": "Udemy",
+      "isDisplayed": true,
+      "certificats": [
+        { "id": 4, "path": "certificat-symfony-example.webp", "name": "certificat-symfony" }
+      ],
+      "location": null
+    },
+    {
+      "id": 33,
+      "title": "React de A à Z (Hooks, Redux, Contexte)",
+      "name_fr": "React de A à Z (Hooks, Redux, Contexte inclus)",
+      "name_en": "React A to Z (Hooks, Redux, Context included)",
+      "name_it": "React dalla A alla Z (Hooks, Redux, Context inclusi)",
+      "description_fr": "<p>Formation complète sur React : composants, State, Props, React Router, Context API, Redux, Hooks, appels API avec Axios, dark/light mode.</p>",
+      "description_en": "<p>Complete React training: components, State, Props, React Router, Context API, Redux, Hooks, API calls with Axios, dark/light mode.</p>",
+      "description_it": "<p>Formazione completa su React: componenti, State, Props, React Router, Context API, Redux, Hooks, chiamate API con Axios, modalità chiaro/scuro.</p>",
+      "debut": "2023-12-26T00:00:00+00:00",
+      "fin": "2023-12-29T00:00:00+00:00",
+      "ecole": "Udemy",
+      "isDisplayed": true,
+      "certificats": [
+        { "id": 9, "path": "certificat-react-example.webp", "name": "certificat-react" }
+      ],
+      "location": null
+    }
+  ],
+
+  "skylls": [
+    { "id": 1, "name": "PHP", "rowss": 3, "colss": 5, "author": "John Doe", "image": "/uploads/skylls/php.webp", "title": "PHP" },
+    { "id": 2, "name": "JavaScript", "rowss": 2, "colss": 3, "author": "John Doe", "image": "/uploads/skylls/javascript.webp", "title": "JavaScript" },
+    { "id": 3, "name": "React & Redux", "rowss": 2, "colss": 4, "author": "John Doe", "image": "/uploads/skylls/react.webp", "title": "React & Redux" },
+    { "id": 4, "name": "Python", "rowss": 4, "colss": 2, "author": "John Doe", "image": "/uploads/skylls/python.webp", "title": "Python" },
+    { "id": 5, "name": "Symfony", "rowss": 4, "colss": 2, "author": "John Doe", "image": "/uploads/skylls/symfony.webp", "title": "Symfony" },
+    { "id": 6, "name": "Tailwind CSS", "rowss": 2, "colss": 3, "author": "John Doe", "image": "/uploads/skylls/tailwind.webp", "title": "Tailwind CSS" },
+    { "id": 7, "name": "MySQL", "rowss": 3, "colss": 2, "author": "John Doe", "image": "/uploads/skylls/mysql.webp", "title": "MySQL" },
+    { "id": 8, "name": "HTML CSS", "rowss": 4, "colss": 2, "author": "John Doe", "image": "/uploads/skylls/html-css.webp", "title": "HTML CSS" },
+    { "id": 9, "name": "Git", "rowss": 2, "colss": 1, "author": "John Doe", "image": "/uploads/skylls/git.webp", "title": "Git" },
+    { "id": 10, "name": "Bootstrap", "rowss": 1, "colss": 3, "author": "John Doe", "image": "/uploads/skylls/bootstrap.webp", "title": "Bootstrap" },
+    { "id": 11, "name": "Node.js", "rowss": 1, "colss": 2, "author": "John Doe", "image": "/uploads/skylls/nodejs.webp", "title": "Node.js" },
+    { "id": 12, "name": "MUI", "rowss": 1, "colss": 3, "author": "John Doe", "image": "/uploads/skylls/mui.webp", "title": "MUI" },
+    { "id": 13, "name": "Docker", "rowss": 1, "colss": 1, "author": "John Doe", "image": "/uploads/skylls/docker.webp", "title": "Docker" }
+  ],
+
+  "experiences": [
+    {
+      "id": 1,
+      "title": "Fullstack Developer",
+      "description_fr": "<ul><li>Création d'applications web avec Symfony / React</li><li>Développement de dashboards de gestion</li><li>Intégration d'API REST sécurisées, JWT</li><li>Interfaces modernes (Tailwind CSS, MUI)</li><li>Gestion d'utilisateurs, statistiques, WebSockets</li></ul>",
+      "description_en": "<ul><li>Building web apps with Symfony / React</li><li>Creating admin dashboards</li><li>Secure API integration (JWT)</li><li>Modern UI design (Tailwind CSS, MUI)</li><li>User management, statistics, WebSockets</li></ul>",
+      "description_it": "<ul><li>Creazione di applicazioni web con Symfony / React</li><li>Sviluppo di dashboard gestionali</li><li>Integrazione API REST sicure, JWT</li><li>Interfacce moderne (Tailwind CSS, MUI)</li><li>Gestione utenti, statistiche, WebSockets</li></ul>",
+      "debut": "2023-01-01T00:00:00+00:00",
+      "end": null,
+      "employer": "Projets personnels",
+      "adresse": "Paris / Remote"
+    },
+    {
+      "id": 2,
+      "title": "Développeur Frontend",
+      "description_fr": "<ul><li>Création d'interfaces responsives React + Tailwind</li><li>Intégration d'APIs REST</li><li>Optimisation UX et performances</li></ul>",
+      "description_en": "<ul><li>Building responsive interfaces with React + Tailwind</li><li>REST API integration</li><li>UX and performance optimization</li></ul>",
+      "description_it": "<ul><li>Creazione di interfacce responsive con React + Tailwind</li><li>Integrazione API REST</li><li>Ottimizzazione UX e prestazioni</li></ul>",
+      "debut": "2021-06-01T00:00:00+00:00",
+      "end": "2022-12-31T00:00:00+00:00",
+      "employer": "WebAgency",
+      "adresse": "Lyon"
+    },
+    {
+      "id": 3,
+      "title": "Stagiaire Développeur Web",
+      "description_fr": "<ul><li>Développement d'un MVP en Symfony</li><li>Apprentissage des méthodes agiles</li><li>Travail en équipe sur Git</li></ul>",
+      "description_en": "<ul><li>MVP development in Symfony</li><li>Learning agile methodologies</li><li>Team collaboration on Git</li></ul>",
+      "description_it": "<ul><li>Sviluppo di un MVP in Symfony</li><li>Apprendimento delle metodologie agili</li><li>Collaborazione in team su Git</li></ul>",
+      "debut": "2020-03-01T00:00:00+00:00",
+      "end": "2020-08-31T00:00:00+00:00",
+      "employer": "StartupLab",
+      "adresse": "Bordeaux"
+    }
+  ]
+}
