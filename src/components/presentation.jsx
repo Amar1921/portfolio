@@ -1,9 +1,9 @@
-import { Container, Typography, alpha } from "@mui/material";
-import { useSelector } from "react-redux";
-import React, { useEffect, useState, useMemo } from "react";
-import { PresentationSkeleton } from "@/ui/presentationSkeleton.jsx";
+import {alpha, Container, Typography} from "@mui/material";
+import {useSelector} from "react-redux";
+import React, {useEffect, useMemo, useState} from "react";
+import {PresentationSkeleton} from "@/ui/presentationSkeleton.jsx";
 import Box from "@mui/material/Box";
-import { useTranslation } from "react-i18next";
+import {useTranslation} from "react-i18next";
 
 const Presentation = () => {
     const { loading, data } = useSelector((state) => state.dashboard);
@@ -45,7 +45,7 @@ const Presentation = () => {
         <Box
             component="section"
             sx={{
-                py: { xs: 6, md: 8 },
+                py: { xs: 6, md: 4 },
                 px: 2,
                 position: "relative",
                 "&::before": {

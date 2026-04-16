@@ -2,21 +2,19 @@
 // FILE: pages/portfolio/formations/Formation.jsx
 // Gold themed — section header, pagination, no Grid wrapper
 // ═══════════════════════════════════════════════════════════════
-import React, { useEffect } from "react";
-import { useDispatch, useSelector } from "react-redux";
-import {
-    Alert, Box, Button, Pagination, PaginationItem,
-    Skeleton, Typography
-} from "@mui/material";
+import React, {useEffect} from "react";
+import {useDispatch, useSelector} from "react-redux";
+import {Alert, Box, Button, Pagination, PaginationItem, Skeleton, Typography} from "@mui/material";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import ErrorOutlineIcon from "@mui/icons-material/ErrorOutline";
 import RefreshIcon from "@mui/icons-material/Refresh";
-import { useTranslation } from "react-i18next";
-import { SkeletonFormation } from "@/ui/skeletonFormation.jsx";
-import { getDashboardData, setPage } from "@/redux/features/dashboardSlice.js";
-import { usePagination } from "@/hooks/usePagination.js";
-import { TableFormation } from "./TableauFormation.jsx";
+import {useTranslation} from "react-i18next";
+import {SkeletonFormation} from "@/ui/skeletonFormation.jsx";
+import {getDashboardData, setPage} from "@/redux/features/dashboardSlice.js";
+import {usePagination} from "@/hooks/usePagination.js";
+import {TableFormation} from "./TableauFormation.jsx";
+import SeoHead from "../../ui/SeoHead.jsx";
 
 const PER_PAGE = 6;
 
@@ -59,6 +57,13 @@ export function Formation() {
     }
 
     return (
+        <>
+            <SeoHead
+                title="Formations & Certifications | Amar Syll — Grenoble"
+                description="Parcours de formation d'Amar Syll, développeur Full Stack basé à Grenoble : Symfony, React, PHP, Node.js et développement web moderne."
+                canonical="https://amarsyll.pro/formations"
+            />
+
         <Box sx={{ p: { xs: 2, sm: 3, md: 5 }, minHeight: "100vh", maxWidth: 1100, mx: "auto", width: "100%" }}>
             {/* ─── Section Header (même style que Portfolio) ─── */}
             <Box sx={{ mb: 5, pt: 10 }}>
@@ -102,5 +107,6 @@ export function Formation() {
                 </Box>
             )}
         </Box>
+        </>
     );
 }
