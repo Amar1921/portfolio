@@ -2,20 +2,17 @@
 // FILE: components/ProjectCard.jsx
 // Gold editorial card — centered, maxWidth 520
 // ═══════════════════════════════════════════════════════════════
-import React, { useMemo } from "react";
-import {
-    Box, Card, CardContent, CardActions,
-    Typography, Chip, Button, alpha
-} from "@mui/material";
-import { useNavigate } from "react-router-dom";
-import { useTranslation } from "react-i18next";
+import React, {useMemo} from "react";
+import {alpha, Box, Button, Card, CardActions, CardContent, Chip, Typography} from "@mui/material";
+import {useNavigate} from "react-router-dom";
+import {useTranslation} from "react-i18next";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import StarIcon from "@mui/icons-material/Star";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 
 const RECENT_CUTOFF = new Date();
-RECENT_CUTOFF.setMonth(RECENT_CUTOFF.getMonth() - 6);
+RECENT_CUTOFF.setMonth(RECENT_CUTOFF.getMonth() - 2);
 
 const htmlToText = (html) => {
     if (!html) return "";
@@ -55,8 +52,10 @@ export const ProjectCard = ({ project }) => {
     const truncated = plainText.length > 180 ? plainText.slice(0, 180) + "…" : plainText;
     const techs = useMemo(() => extractTechs(description), [description]);
 
+
+    const isRecent = project.date && new Date(project.date) >= RECENT_CUTOFF;
+
     const projectDate = project.updated_at || project.date;
-    const isRecent = projectDate && new Date(projectDate) >= RECENT_CUTOFF;
     const dateFormatted = projectDate
         ? new Date(projectDate).toLocaleDateString(
             lang === "fr" ? "fr-FR" : lang === "it" ? "it-IT" : "en-US",

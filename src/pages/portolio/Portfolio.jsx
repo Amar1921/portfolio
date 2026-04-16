@@ -2,30 +2,24 @@
 // FILE: Portfolio.jsx — REMPLACE ENTIÈREMENT ton ancien fichier
 // Plus de Grid container/item — tout en Box + CSS Grid
 // ═══════════════════════════════════════════════════════════════
-import React, { useEffect } from "react";
-import {
-    Typography, Box, Alert, Button, Chip, Card, CardContent,
-    CardActions, useTheme, alpha
-} from "@mui/material";
-import { useDispatch, useSelector } from "react-redux";
-import { useTranslation } from "react-i18next";
+import React, {useEffect} from "react";
+import {Alert, alpha, Box, Button, Typography, useTheme} from "@mui/material";
+import {useDispatch, useSelector} from "react-redux";
+import {useTranslation} from "react-i18next";
 import ErrorOutlineIcon from "@mui/icons-material/ErrorOutline";
 import RefreshIcon from "@mui/icons-material/Refresh";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
-import EmailIcon from "@mui/icons-material/Email";
+import ChatBubbleOutlineIcon from "@mui/icons-material/ChatBubbleOutline";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
-import CalendarTodayIcon from "@mui/icons-material/CalendarToday";
-import PlaceIcon from "@mui/icons-material/Place";
-import BusinessIcon from "@mui/icons-material/Business";
 import Skills from "@/components/skills.jsx";
-import { Projects } from "@/pages/projetcs/Project.jsx";
-import { Contact } from "@/components/contact.jsx";
+import {Projects} from "@/pages/projetcs/Project.jsx";
+import {Contact} from "@/components/contact.jsx";
 import Presentation from "@/components/presentation.jsx";
-import { getDashboardData } from "@/redux/features/dashboardSlice.js";
-import { format } from "date-fns";
-import { fr, enUS, it } from "date-fns/locale";
-import parse from "html-react-parser";
+import {getDashboardData} from "@/redux/features/dashboardSlice.js";
+import {format} from "date-fns";
+import {enUS, fr, it} from "date-fns/locale";
+import {ExperienceCard} from "@/components/ExperienceCard.jsx";
 
 const locales = { fr, en: enUS, it };
 
@@ -44,12 +38,24 @@ const Section = ({ id, overline, title, children, maxWidth = 1100 }) => (
 );
 
 // ─── Pill button (hero links) ───
-const PillButton = ({ href, icon, children }) => {
+const PillButton = ({ onClick, href, icon, children }) => {
     const theme = useTheme();
+    const commonSx = {
+        borderRadius: 100, px: 2.5, py: 1, fontSize: "0.75rem",
+        borderColor: alpha(theme.palette.primary.main, 0.25), color: "primary.main",
+        "&:hover": { bgcolor: "primary.main", color: "primary.contrastText", borderColor: "primary.main" }
+    };
+
+    if (onClick) {
+        return (
+            <Button variant="outlined" onClick={onClick} startIcon={icon} sx={commonSx}>
+                {children}
+            </Button>
+        );
+    }
+
     return (
-        <Button variant="outlined" href={href} target={href?.startsWith("mailto") ? undefined : "_blank"} startIcon={icon}
-                sx={{ borderRadius: 100, px: 2.5, py: 1, fontSize: "0.75rem", borderColor: alpha(theme.palette.primary.main, 0.25), color: "primary.main",
-                    "&:hover": { bgcolor: "primary.main", color: "primary.contrastText", borderColor: "primary.main" } }}>
+        <Button variant="outlined" href={href} target={href?.startsWith("mailto") ? undefined : "_blank"} startIcon={icon} sx={commonSx}>
             {children}
         </Button>
     );
@@ -62,96 +68,6 @@ const TwoColGrid = ({ children }) => (
     </Box>
 );
 
-// ═══════════════════════════════════════════════
-// ExperienceCard — MÊME STYLE que ProjectCard
-// ═══════════════════════════════════════════════
-const ExperienceCard = ({ experience, lang, formatDate, t }) => {
-    const isActive = !experience.end;
-    return (
-        <Card sx={{
-            display: "flex", flexDirection: "column", height: "100%",
-            width: "100%", maxWidth: 520, mx: "auto",
-            position: "relative", overflow: "visible",
-            // Barre gold en haut
-            "&::before": {
-                content: '""', position: "absolute", top: 0, left: 0, right: 0, height: 3,
-                borderRadius: "8px 8px 0 0",
-                background: (t) => isActive ? t.palette.primary.main : alpha(t.palette.primary.main, 0.15),
-                transition: "all 0.4s ease",
-            },
-            "&:hover::before": { background: (t) => t.palette.primary.main, height: 4 },
-        }}>
-            {/* Badge "En cours" */}
-            {isActive && (
-                <Chip label={t("En cours", "En cours")} size="small" sx={{
-                    position: "absolute", top: -10, right: 16, zIndex: 2,
-                    bgcolor: "success.main", color: "#fff",
-                    fontSize: "0.58rem", fontWeight: 700, height: 22,
-                    textTransform: "uppercase", letterSpacing: "0.1em",
-                    boxShadow: (t) => `0 2px 8px ${alpha(t.palette.success.main, 0.4)}`,
-                }} />
-            )}
-
-            <CardContent sx={{ p: 2.5, pt: 3, flex: 1, display: "flex", flexDirection: "column" }}>
-                {/* Date + Lieu */}
-                <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "center", mb: 1.5, flexWrap: "wrap", gap: 0.5 }}>
-                    <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
-                        <CalendarTodayIcon sx={{ fontSize: 12, color: "primary.main", opacity: 0.7 }} />
-                        <Typography variant="caption" sx={{ color: "text.disabled", fontWeight: 500 }}>
-                            {formatDate(experience.debut)} — {experience.end ? formatDate(experience.end) : t("Présent", "Présent")}
-                        </Typography>
-                    </Box>
-                    <Box sx={{ display: "flex", alignItems: "center", gap: 0.3 }}>
-                        <PlaceIcon sx={{ fontSize: 12, color: "text.disabled" }} />
-                        <Typography variant="caption" sx={{ color: "text.disabled" }}>{experience.adresse}</Typography>
-                    </Box>
-                </Box>
-
-                {/* Titre */}
-                <Typography variant="h6" sx={{
-                    fontFamily: "'Cormorant Garamond', serif", fontWeight: 600,
-                    fontSize: "1.2rem", lineHeight: 1.3, mb: 0.5,
-                }}>{experience.title}</Typography>
-
-                {/* Entreprise */}
-                <Box sx={{ display: "flex", alignItems: "center", gap: 0.5, mb: 1.5 }}>
-                    <BusinessIcon sx={{ fontSize: 13, color: "primary.main", opacity: 0.7 }} />
-                    <Typography variant="subtitle2" sx={{ color: "primary.main", fontWeight: 500, fontSize: "0.82rem" }}>
-                        {experience.employer}
-                    </Typography>
-                </Box>
-
-                {/* Description scrollable */}
-                <Box sx={{
-                    color: "text.secondary", fontSize: "0.85rem", lineHeight: 1.7, fontWeight: 300,
-                    maxHeight: 140, overflowY: "auto", pr: 0.5, flex: 1,
-                    "& ul": { pl: 2, mb: 1 }, "& li": { mb: 0.3 }, "& p": { mb: 0.5 },
-                    "&::-webkit-scrollbar": { width: 3 },
-                    "&::-webkit-scrollbar-thumb": { background: (t) => alpha(t.palette.primary.main, 0.2), borderRadius: 1 },
-                }}>
-                    {parse(experience[`description_${lang}`] || "")}
-                </Box>
-            </CardContent>
-
-            {/* Footer — même style que ProjectCard */}
-            <CardActions sx={{
-                px: 2.5, pb: 2, pt: 1,
-                borderTop: 1, borderColor: (t) => alpha(t.palette.divider, 0.5),
-                justifyContent: "space-between",
-            }}>
-                <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
-                    <BusinessIcon sx={{ fontSize: 14, color: "primary.main" }} />
-                    <Typography variant="caption" sx={{ color: "primary.main", fontWeight: 500 }}>
-                        {experience.employer}
-                    </Typography>
-                </Box>
-                <Typography variant="caption" sx={{ color: "text.disabled" }}>
-                    {experience.adresse}
-                </Typography>
-            </CardActions>
-        </Card>
-    );
-};
 
 // ═══════════════════════════════════════════════
 // MAIN PORTFOLIO — plus de Grid container/item
@@ -168,6 +84,11 @@ export const Portfolio = () => {
         if (!dateStr) return t("Présent", "Présent");
         try { return format(new Date(dateStr), fmt, { locale: locales[lang] || fr }); }
         catch { return dateStr; }
+    };
+
+    // ═══ Fonction de scroll vers la section contact ═══
+    const scrollToContact = () => {
+        document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
     };
 
     if (error && !data) {
@@ -190,7 +111,7 @@ export const Portfolio = () => {
 
             {/* ═══ HERO ═══ */}
             <Box id="hero" sx={{
-                minHeight: "100vh", display: "flex", flexDirection: "column",
+                minHeight: "50vh", display: "flex", flexDirection: "column",
                 justifyContent: "center", alignItems: "center", textAlign: "center",
                 px: 3, pt: 10, pb: 6, position: "relative",
             }}>
@@ -206,7 +127,10 @@ export const Portfolio = () => {
                 <Box sx={{ display: "flex", gap: 1, flexWrap: "wrap", justifyContent: "center", mb: 4 }}>
                     {data.github && <PillButton href={data.github} icon={<GitHubIcon />}>GitHub</PillButton>}
                     {data.linkedin && <PillButton href={data.linkedin} icon={<LinkedInIcon />}>LinkedIn</PillButton>}
-                    <PillButton href={`mailto:${data.email}`} icon={<EmailIcon />}>Contact</PillButton>
+                    {/* ✅ BOUTON CONTACT : SCROLL VERS LE FORMULAIRE */}
+                    <PillButton onClick={scrollToContact} icon={<ChatBubbleOutlineIcon />}>Contact</PillButton>
+                    {/* Bouton Email conservé séparément si souhaité */}
+                    {/*<PillButton href={`mailto:${data.email}`} icon={<EmailIcon />}>Email</PillButton>*/}
                 </Box>
                 <Box onClick={() => document.getElementById("home")?.scrollIntoView({ behavior: "smooth" })}
                      sx={{ position: "absolute", bottom: 32, color: "text.disabled", cursor: "pointer",
@@ -222,11 +146,33 @@ export const Portfolio = () => {
             {/* ═══ EXPERIENCES — 2 colonnes, même style que Projects ═══ */}
             {data.experiences?.length > 0 && (
                 <Section id="experience" overline={t("exp_label", "Parcours")} title={t("exp_title", "Expérience Professionnelle")}>
-                    <TwoColGrid>
-                        {data.experiences.map((exp) => (
-                            <ExperienceCard key={exp.id} experience={exp} lang={lang} formatDate={formatDate} t={t} />
-                        ))}
-                    </TwoColGrid>
+                    <Box sx={{
+                        display: "grid",
+                        gridTemplateColumns: { xs: "1fr", md: "repeat(2, 1fr)" },
+                        gap: 3,
+                        width: "100%"
+                    }}>
+                        {data.experiences.map((exp, index) => {
+                            const isLastOdd = index === data.experiences.length - 1 && data.experiences.length % 2 !== 0;
+
+                            return (
+                                <Box key={exp.id} sx={{
+                                    gridColumn: isLastOdd ? { md: "1 / -1" } : "auto",
+                                    width: "100%",
+                                    maxWidth: isLastOdd ? "100%" : "520px",
+                                    mx: isLastOdd ? 0 : "auto",
+                                    ...(isLastOdd && {
+                                        '& .MuiCard-root': {
+                                            maxWidth: '100%',
+                                            width: '100%'
+                                        }
+                                    })
+                                }}>
+                                    <ExperienceCard experience={exp} lang={lang} formatDate={formatDate} t={t} />
+                                </Box>
+                            );
+                        })}
+                    </Box>
                 </Section>
             )}
 

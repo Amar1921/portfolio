@@ -3,14 +3,13 @@
 // Compact pill grid — minimal vertical space
 // ═══════════════════════════════════════════════════════════════
 import React from "react";
-import { Box, Typography, alpha, useTheme } from "@mui/material";
-import { useSelector } from "react-redux";
-import { SkeletonSkill } from "@/ui/skeletonSkill.jsx";
+import {alpha, Box, Typography} from "@mui/material";
+import {useSelector} from "react-redux";
+import {SkeletonSkill} from "@/ui/skeletonSkill.jsx";
 
 const URL = import.meta.env.VITE_BASE_URL;
 
 export default function Skills() {
-    const theme = useTheme();
     const { data, loading } = useSelector((state) => state.dashboard);
     const skills = data?.skylls || [];
 
